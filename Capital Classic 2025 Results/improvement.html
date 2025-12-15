@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Improvement</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Nav injected here -->
+    <div id="nav-slot"></div>
+
+    <main class="container">
+      <header class="page-header">
+        <div>
+          <h1 class="title">Improvement</h1>
+          <p class="subtitle">Time drops, trends, and progression insights.</p>
+        </div>
+      </header>
+
+      <section class="card panel">
+        <div class="panel-head">
+          <h2 class="panel-title">Improvement Data</h2>
+          <p class="panel-subtitle">Name, Event, Entry Time, Result Time</p>
+        </div>
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="ALL">All</button>
+          <button class="filter-btn" data-filter="East Senior 1">
+            East Senior 1
+          </button>
+          <button class="filter-btn" data-filter="East Senior 2">
+            East Senior 2
+          </button>
+          <button class="filter-btn" data-filter="East Age Group Select">
+            East Age Group Select
+          </button>
+          <button class="filter-btn" data-filter="West Senior 1">
+            West Senior 1
+          </button>
+          <button class="filter-btn" data-filter="West Senior 2">
+            West Senior 2
+          </button>
+          <button class="filter-btn" data-filter="West Age Group Select">
+            West Age Group Select
+          </button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table" id="improvementTable">
+            <thead>
+              <tr>
+                <th>Swimmer</th>
+                <th>Event</th>
+                <th>Swim</th>
+                <th>Entry</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td colspan="4" class="table-loading">Loading data…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

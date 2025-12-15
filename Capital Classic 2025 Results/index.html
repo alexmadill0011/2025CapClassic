@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2025 YOTA/Arena Capital Classic</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Nav injected here -->
+    <div id="nav-slot"></div>
+
+    <main class="container">
+      <header class="page-header">
+        <div>
+          <h1 class="title">Cap Classic Recap</h1>
+          <p class="subtitle">
+            Meet review — swimmers, swims, drops, cuts, and records.
+          </p>
+        </div>
+
+        <div class="header-actions">
+          <button class="btn" id="refreshBtn" type="button">Refresh</button>
+        </div>
+      </header>
+
+      <section class="grid grid-5">
+        <article class="card metric" data-metric="swimmers">
+          <div class="metric-top">
+            <div class="metric-label">Total Swimmers</div>
+            <div class="pill">Unique</div>
+          </div>
+          <div class="metric-value" id="metricSwimmers">—</div>
+          <div class="metric-sub" id="metricSwimmersSub">Waiting for data…</div>
+        </article>
+
+        <article class="card metric" data-metric="swims">
+          <div class="metric-top">
+            <div class="metric-label">Total Swims</div>
+            <div class="pill">Entries</div>
+          </div>
+          <div class="metric-value" id="metricSwims">—</div>
+          <div class="metric-sub" id="metricSwimsSub">Waiting for data…</div>
+        </article>
+
+        <article class="card metric" data-metric="drops">
+          <div class="metric-top">
+            <div class="metric-label">Total Drops</div>
+            <div class="pill">Improved</div>
+          </div>
+          <div class="metric-value" id="metricDrops">—</div>
+          <div class="metric-sub" id="metricDropsSub">Waiting for data…</div>
+        </article>
+
+        <article class="card metric" data-metric="cuts">
+          <div class="metric-top">
+            <div class="metric-label">New Cuts</div>
+            <div class="pill">Standards</div>
+          </div>
+          <div class="metric-value" id="metricCuts">—</div>
+          <div class="metric-sub" id="metricCutsSub">Waiting for data…</div>
+        </article>
+
+        <article class="card metric" data-metric="records">
+          <div class="metric-top">
+            <div class="metric-label">New Records</div>
+            <div class="pill">PB/Team</div>
+          </div>
+          <div class="metric-value" id="metricRecords">—</div>
+          <div class="metric-sub" id="metricRecordsSub">Waiting for data…</div>
+        </article>
+      </section>
+
+      <section class="card panel">
+        <section class="card panel">
+          <div class="panel-head">
+            <h2 class="panel-title">Meet Scoring Summary</h2>
+            <p class="panel-subtitle">
+              Overall, 13 & Over, and 12 & Under results
+            </p>
+          </div>
+
+          <div class="score-grid">
+            <!-- OVERALL -->
+            <div class="score-card">
+              <div class="score-header">Overall</div>
+              <div class="score-row">
+                <span>Team</span><span>1st Place — 2313 pts.</span>
+              </div>
+              <div class="score-row">
+                <span>Men</span><span>1st Place — 1183 pts.</span>
+              </div>
+              <div class="score-row">
+                <span>Women</span><span>1st Place — 1130 pts.</span>
+              </div>
+            </div>
+
+            <!-- 13 & OVER -->
+            <div class="score-card">
+              <div class="score-header">13 & Over</div>
+              <div class="score-row">
+                <span>Team</span><span>4th Place — 908 pts.</span>
+              </div>
+              <div class="score-row">
+                <span>Men</span><span>3rd Place — 498 pts.</span>
+              </div>
+              <div class="score-row">
+                <span>Women</span><span>3rd Place — 410 pts.</span>
+              </div>
+            </div>
+
+            <!-- 12 & UNDER -->
+            <div class="score-card">
+              <div class="score-header">12 & Under</div>
+              <div class="score-row">
+                <span>Team</span><span>1st Place — 1405 pts.</span>
+              </div>
+              <div class="score-row">
+                <span>Men</span><span>1st Place — 685 pts.</span>
+              </div>
+              <div class="score-row">
+                <span>Women</span><span>1st Place — 720 pts.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-left">Swim Dashboard</div>
+        <div class="footer-right" id="lastUpdated">Last updated: —</div>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
